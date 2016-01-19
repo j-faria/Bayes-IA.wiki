@@ -1,0 +1,1 @@
+- Pretty much all the links in [this page](http://statweb.stanford.edu/~sabatti/Stat370/) are incredibly interesting if you want to read more about the Bayesian way of doing things.
