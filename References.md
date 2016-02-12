@@ -1,2 +1,3 @@
+- See the references at the end of the slides
 - Pretty much all the links in [this page](http://statweb.stanford.edu/~sabatti/Stat370/) are incredibly interesting if you want to read more about the Bayesian way of doing things.
 - [This article](http://www.astro.cornell.edu/staff/loredo/bayes/return.pdf) is geared towards astronomers and advocates the use of Bayesian probability in our field.
